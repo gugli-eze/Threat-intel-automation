@@ -45,7 +45,7 @@ cp .env.example .env
 python3 threat_checker.py -i 8.8.8.8
 
 * **Análisis masivo desde archivo y exportación a JSON:**
-python3 threat_checker.py -f iocs.txt -o resultado.json
+python3 threat_checker.py -f lista_ips.txt -o resultado.json
 
 ---
 
